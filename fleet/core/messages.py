@@ -12,10 +12,10 @@ from typing import Any, Optional
 
 BROADCAST = "broadcast"
 
-# Every envelope is stamped with these so a receiver can tell a DroneFleet
+# Every envelope is stamped with these so a receiver can tell a Wingman
 # message from anything else sharing the broker, and refuse a version it does
 # not actually understand.
-PROTOCOL = "dronefleet"
+PROTOCOL = "wingman"
 PROTOCOL_VERSION = "1.0"
 
 

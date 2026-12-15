@@ -1,4 +1,4 @@
-# DroneFleet Interoperability Protocol v1
+# Wingman Interoperability Protocol v1
 
 This project treats the mothership and each vehicle as independent network
 participants. A vendor-specific vehicle adapter only has to implement this
@@ -57,7 +57,7 @@ Every message on every topic has the same shape:
 
 ```json
 {
-  "protocol": "dronefleet",
+  "protocol": "wingman",
   "protocol_version": "1.0",
   "type": "TASK_ASSIGN",
   "msg_id": "unique-message-id",
@@ -104,7 +104,7 @@ vehicle can be tasked safely **without guessing**.
 
 ```json
 {
-  "protocol": "dronefleet",
+  "protocol": "wingman",
   "schema_version": 1,
   "drone_id": "vendorA-scout-07",
   "callsign": "Scout 07",

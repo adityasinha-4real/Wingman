@@ -1,4 +1,4 @@
-"""Versioned DroneFleet wire contract.
+"""Versioned Wingman wire contract.
 
 This module is the boundary between a mothership and an independently built
 vehicle. A vendor adapter only has to produce a `DroneManifest` and exchange
@@ -21,7 +21,7 @@ from typing import Any, Optional
 from .nlp import clamp_constraints
 from .registry import Capability, Constraints, DroneRecord
 
-PROTOCOL_NAME = "dronefleet"
+PROTOCOL_NAME = "wingman"
 PROTOCOL_VERSION = "1.0"
 SCHEMA_VERSION = 1
 

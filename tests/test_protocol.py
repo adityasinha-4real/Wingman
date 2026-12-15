@@ -79,7 +79,7 @@ def test_manifest() -> None:
     good = manifest("v-1", ["area_search"]).to_dict()
     m = manifest_from_dict(good)
     check("round-trips through the wire form", m.drone_id, "v-1")
-    check("stamps the protocol name", good["protocol"], "dronefleet")
+    check("stamps the protocol name", good["protocol"], "wingman")
 
     raises("a non-object manifest is refused", lambda: manifest_from_dict([1, 2]))
     raises("a foreign protocol is refused",
