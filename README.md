@@ -1,6 +1,6 @@
-# DroneFleet
+# Wingman
 
-Describe your drones in plain English, give them a mission, and DroneFleet tells you **whether the
+Describe your drones in plain English, give them a mission, and Wingman tells you **whether the
 fleet can actually do it** before anything takes off. If it can't, it names exactly what's missing.
 Then it flies the mission in a physics sim over MQTT, rendered as a GBA-style overworld.
 

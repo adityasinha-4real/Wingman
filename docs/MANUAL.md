@@ -1,4 +1,4 @@
-# DroneFleet — User Manual
+# Wingman — User Manual
 
 Master/slave drone coordination over **MQTT**, with a feasibility engine that
 decides whether a mission is *possible* before anything takes off, and a
@@ -84,7 +84,7 @@ The MQTT 3.1.1 broker, the MQTT client and the WebSocket server are all
 implemented in this repo in pure `asyncio`.
 
 ```
-cd DroneFleet
+cd Wingman
 python3 run.py
 ```
 
