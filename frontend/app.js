@@ -1,4 +1,4 @@
-/* DroneFleet frontend — a GBA-style overworld that happens to be a ground
+/* Wingman frontend — a GBA-style overworld that happens to be a ground
    control station.
 
    Strictly an observer: it receives world snapshots, plan updates and raw
