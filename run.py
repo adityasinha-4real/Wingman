@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""DroneFleet — master/slave drone coordination over MQTT.
+"""Wingman — master/slave drone coordination over MQTT.
 
     python3 run.py                 # embedded broker + web UI on :8080
     python3 run.py --port 9000
@@ -19,7 +19,7 @@ from fleet.web.runtime import Runtime
 
 
 async def main() -> None:
-    ap = argparse.ArgumentParser(description="DroneFleet simulation")
+    ap = argparse.ArgumentParser(description="Wingman simulation")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8080)
     ap.add_argument("--mqtt-host", default="127.0.0.1")
@@ -53,7 +53,7 @@ async def main() -> None:
         use_llm = await rt.enable_llm(args.llm_model, args.llm_host)
 
     url = f"http://{args.host}:{args.port}"
-    print(f"\n  DroneFleet ready  →  {url}")
+    print(f"\n  Wingman ready  →  {url}")
     print(f"  MQTT bus on {args.mqtt_host}:{args.mqtt_port}"
           f"{' (embedded)' if not args.no_embed_broker else ''}")
     print(f"  Parser: {'LLM ' + args.llm_model if use_llm else 'deterministic'}"

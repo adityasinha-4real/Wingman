@@ -417,14 +417,14 @@ async def run(args: argparse.Namespace) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(description="Standalone DroneFleet protocol drone")
+    p = argparse.ArgumentParser(description="Standalone Wingman protocol drone")
     p.add_argument("--id", required=True, help="globally unique vehicle identifier")
     p.add_argument("--name", help="operator callsign; defaults to --id")
     p.add_argument("--profile", choices=sorted(PROFILES), default="recon")
     p.add_argument("--capability", action="append",
                    help="declare this capability instead of the profile's set "
                         "(repeatable)")
-    p.add_argument("--manufacturer", default="DroneFleet Reference")
+    p.add_argument("--manufacturer", default="Wingman Reference")
     p.add_argument("--model", default="DF-Reference-1")
     p.add_argument("--serial", default="")
     p.add_argument("--firmware", default="0.1-demo")
